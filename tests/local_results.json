@@ -1,0 +1,496 @@
+{
+  "expectations": {
+    "silver_co2": {
+      "input_rows": 56269,
+      "valid_country": {
+        "failed": 0,
+        "action": "drop"
+      },
+      "valid_year": {
+        "failed": 0,
+        "action": "drop"
+      },
+      "non_negative_co2": {
+        "failed": 0,
+        "action": "drop"
+      },
+      "positive_population": {
+        "failed": 0,
+        "action": "drop"
+      }
+    },
+    "silver_energy": {
+      "input_rows": 23377,
+      "valid_country": {
+        "failed": 0,
+        "action": "drop"
+      },
+      "valid_year": {
+        "failed": 0,
+        "action": "drop"
+      },
+      "non_negative_energy": {
+        "failed": 0,
+        "action": "drop"
+      },
+      "fossil_share_energy_in_range": {
+        "failed": 0,
+        "action": "drop"
+      },
+      "renewables_share_energy_in_range": {
+        "failed": 0,
+        "action": "drop"
+      },
+      "low_carbon_share_energy_in_range": {
+        "failed": 0,
+        "action": "drop"
+      },
+      "coal_share_energy_in_range": {
+        "failed": 0,
+        "action": "drop"
+      },
+      "oil_share_energy_in_range": {
+        "failed": 0,
+        "action": "drop"
+      },
+      "gas_share_energy_in_range": {
+        "failed": 0,
+        "action": "drop"
+      },
+      "nuclear_share_energy_in_range": {
+        "failed": 0,
+        "action": "drop"
+      },
+      "hydro_share_energy_in_range": {
+        "failed": 0,
+        "action": "drop"
+      },
+      "solar_share_energy_in_range": {
+        "failed": 0,
+        "action": "drop"
+      },
+      "wind_share_energy_in_range": {
+        "failed": 0,
+        "action": "drop"
+      },
+      "renewables_share_elec_in_range": {
+        "failed": 0,
+        "action": "drop"
+      }
+    },
+    "silver_country_year": {
+      "input_rows": 16803,
+      "has_co2": {
+        "failed": 1857,
+        "action": "drop"
+      },
+      "has_energy": {
+        "failed": 6978,
+        "action": "drop"
+      },
+      "has_population": {
+        "failed": 139,
+        "action": "warn"
+      },
+      "has_gdp": {
+        "failed": 5287,
+        "action": "warn"
+      }
+    }
+  },
+  "counts": {
+    "silver_co2": 56269,
+    "silver_energy": 23377,
+    "silver_country_year": 9806,
+    "gold_country_profile_latest": 79,
+    "gold_decade_trends": 7,
+    "gold_decoupling_2010_2022": 164,
+    "gold_ml_features": 6996,
+    "bronze_co2": 56269,
+    "bronze_energy": 23377
+  },
+  "tables": {
+    "top_emitters": {
+      "columns": [
+        "emitter_rank",
+        "country",
+        "latest_year",
+        "co2_mt",
+        "co2_per_capita_t",
+        "renewables_share_pct",
+        "co2_kg_per_kwh",
+        "energy_transition_stage"
+      ],
+      "rows": [
+        [
+          1,
+          "China",
+          2024,
+          12401.11,
+          8.74,
+          17.47,
+          0.253,
+          "Fossil-dependent"
+        ],
+        [
+          2,
+          "United States",
+          2024,
+          4911.72,
+          14.22,
+          12.05,
+          0.185,
+          "Fossil-dependent"
+        ],
+        [
+          3,
+          "India",
+          2024,
+          3175.55,
+          2.19,
+          9.15,
+          0.28,
+          "Fossil-dependent"
+        ],
+        [
+          4,
+          "Russia",
+          2024,
+          1788.47,
+          12.35,
+          6.0,
+          0.198,
+          "Fossil-dependent"
+        ],
+        [
+          5,
+          "Japan",
+          2024,
+          969.62,
+          7.84,
+          12.7,
+          0.202,
+          "Fossil-dependent"
+        ],
+        [
+          6,
+          "Iran",
+          2024,
+          842.6,
+          9.2,
+          1.43,
+          0.235,
+          "Fossil-dependent"
+        ],
+        [
+          7,
+          "Indonesia",
+          2024,
+          791.92,
+          2.79,
+          10.95,
+          0.265,
+          "Fossil-dependent"
+        ],
+        [
+          8,
+          "Saudi Arabia",
+          2024,
+          630.77,
+          18.57,
+          0.73,
+          0.192,
+          "Fossil-dependent"
+        ],
+        [
+          9,
+          "South Korea",
+          2024,
+          584.77,
+          11.31,
+          4.75,
+          0.162,
+          "Fossil-dependent"
+        ],
+        [
+          10,
+          "Germany",
+          2024,
+          573.93,
+          6.79,
+          23.97,
+          0.18,
+          "Transitioning"
+        ]
+      ]
+    },
+    "decade_trends": {
+      "columns": [
+        "decade",
+        "countries_reporting",
+        "avg_annual_co2_mt",
+        "avg_annual_energy_twh",
+        "renewables_share_pct",
+        "low_carbon_share_pct",
+        "co2_kg_per_kwh"
+      ],
+      "rows": [
+        [
+          1960,
+          65,
+          9814.0,
+          39325.0,
+          6.47,
+          6.75,
+          0.25
+        ],
+        [
+          1970,
+          66,
+          13288.9,
+          55092.0,
+          6.34,
+          7.93,
+          0.241
+        ],
+        [
+          1980,
+          189,
+          17723.4,
+          75920.0,
+          6.89,
+          11.73,
+          0.233
+        ],
+        [
+          1990,
+          203,
+          22872.9,
+          100365.0,
+          6.95,
+          13.43,
+          0.228
+        ],
+        [
+          2000,
+          207,
+          27940.5,
+          123813.0,
+          7.11,
+          13.21,
+          0.226
+        ],
+        [
+          2010,
+          208,
+          34282.3,
+          151729.0,
+          9.71,
+          14.26,
+          0.226
+        ],
+        [
+          2020,
+          204,
+          35981.2,
+          166321.0,
+          13.44,
+          17.63,
+          0.216
+        ]
+      ]
+    },
+    "decoupling_summary": {
+      "columns": [
+        "decoupling_status",
+        "countries"
+      ],
+      "rows": [
+        [
+          "Relative decoupling",
+          57
+        ],
+        [
+          "Absolute decoupling",
+          49
+        ],
+        [
+          "Coupled growth",
+          45
+        ],
+        [
+          "Economic decline",
+          13
+        ]
+      ]
+    },
+    "big_decouplers": {
+      "columns": [
+        "country",
+        "gdp_change_pct",
+        "co2_change_pct",
+        "renewables_share_change_pp"
+      ],
+      "rows": [
+        [
+          "United Kingdom",
+          19.4,
+          -39.4,
+          16.03
+        ],
+        [
+          "Netherlands",
+          20.8,
+          -30.7,
+          11.38
+        ],
+        [
+          "Italy",
+          2.7,
+          -22.5,
+          5.03
+        ],
+        [
+          "France",
+          14.0,
+          -21.9,
+          5.84
+        ],
+        [
+          "Germany",
+          18.4,
+          -19.3,
+          11.86
+        ],
+        [
+          "Spain",
+          9.8,
+          -18.3,
+          4.39
+        ],
+        [
+          "Japan",
+          6.6,
+          -15.0,
+          5.75
+        ],
+        [
+          "United States",
+          27.9,
+          -10.6,
+          5.23
+        ],
+        [
+          "South Africa",
+          19.1,
+          -9.9,
+          3.34
+        ],
+        [
+          "Poland",
+          54.7,
+          -5.8,
+          5.99
+        ],
+        [
+          "Australia",
+          35.3,
+          -4.3,
+          9.16
+        ],
+        [
+          "Canada",
+          25.2,
+          -2.0,
+          2.93
+        ]
+      ]
+    },
+    "india_features": {
+      "columns": [
+        "year",
+        "co2_per_capita",
+        "renewables_share_energy",
+        "co2_pc_change_1y",
+        "co2_pc_avg_5y",
+        "target_next_year"
+      ],
+      "rows": [
+        [
+          2024,
+          2.189,
+          9.15,
+          0.069,
+          1.98,
+          null
+        ],
+        [
+          2023,
+          2.12,
+          8.86,
+          0.141,
+          1.918,
+          2.189
+        ],
+        [
+          2022,
+          1.979,
+          9.42,
+          0.091,
+          1.871,
+          2.12
+        ],
+        [
+          2021,
+          1.888,
+          8.66,
+          0.163,
+          1.832,
+          1.979
+        ],
+        [
+          2020,
+          1.725,
+          8.89,
+          -0.152,
+          1.804,
+          1.888
+        ]
+      ]
+    },
+    "stage_counts": {
+      "columns": [
+        "energy_transition_stage",
+        "countries"
+      ],
+      "rows": [
+        [
+          "Fossil-dependent",
+          43
+        ],
+        [
+          "Transitioning",
+          25
+        ],
+        [
+          "Advanced",
+          11
+        ]
+      ]
+    },
+    "year_range": {
+      "columns": [
+        "min_year",
+        "max_year",
+        "countries"
+      ],
+      "rows": [
+        [
+          1965,
+          2024,
+          208
+        ]
+      ]
+    }
+  }
+}
